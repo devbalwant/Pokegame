@@ -2,7 +2,7 @@ import Navbar from "./components/Navbar";
 import Scoreboard from "./components/Scoreboard";
 import Form from "./components/Form";
 import { PokeProvider } from "./Context/PokeContext";
-import Card from "./components/card";
+import Card from "./components/Card";
 
 const App = () => {
   return (
